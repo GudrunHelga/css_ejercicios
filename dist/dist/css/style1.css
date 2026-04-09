@@ -45,3 +45,21 @@ p > a {
 #platano {
   font-size: 0.5em;
 }
+
+h2 + div {
+  background-color: aquamarine;
+  color: blue;
+}
+
+ul p.paisa {
+  background-color: blue;
+  color: bisque;
+}
+
+header > h1.headertitle,
+h2.headertitle,
+h3.headertitle {
+  font: 1.5em;
+  background-color: black;
+  color: yellowgreen;
+}
