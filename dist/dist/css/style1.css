@@ -1,0 +1,30 @@
+div > div {
+  color: lch(67.05% 85.52 59.95);
+}
+
+p > span {
+  background-color: yellow;
+  color: aqua;
+}
+
+p > a {
+  color: purple;
+}
+
+article > p {
+  font-size: 1.5em;
+}
+
+article p {
+  font: bold;
+  color: green;
+}
+
+h1,
+h3 {
+  background-color: goldenrod;
+}
+
+body ol {
+  color: orange;
+}
