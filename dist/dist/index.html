@@ -25,18 +25,37 @@
   <body>
     <header>
       <!-- Ejercicios de CSS  -->
-      <p>Hello this is how CSS works....exercises. <br />
-        <a>Go back to home page</a>
+      <h1>Hello this is how CSS works....exercises.H1</h1>
+      <section>
+        <div>Div which is the brother of h2</div>
+        <h2>h2 which has one div brother</h2>
+      </section>  
+
+      <p>This is a sentence with a inside it.... <br />
+        <a>Child of p - Go back to home page</a>
       </p>
     </header>
+    <ul>
+      <li>This list is the child of body</li>
+      <li>Lets put some more lines so we</li>
+      <li>can see if CSS is working correctly</li>
+    </ul>
 
     <main>
+      <section id="platano">
+          <p>This p is a child of section class platano</p>
+      </section>
       <article>
-        <h1>How does CSS work.</h1>
+        <h1>How does CSS work. H1 inside - child of article</h1>
         <div>
-          <p>Child of div - This is my first article in HTML, with CSS and enjoying.
-            <span>Trying out the child of p</span>
-            <div> child of p
+          <p class="amarillo">
+            Este parrafo tiene la clase amarillo y será de color rosa oscuro
+          </p>
+        </div>
+        <div>
+          <p>p Child of div - This is my first article in HTML, with CSS and enjoying.
+            <span>Trying out the span child of p</span>
+            <div> div child of p
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                 Necessitatibus at obcaecati sint dolores optio, adipisci
                 reiciendis commodi fugit minus asperiores, assumenda facere
@@ -45,23 +64,35 @@
           </p>
         </div>
         <div>
-          <div>
-            <p>Child of div - This is going extremely well, don't you think?
-              <a href="">Child of p - This is a link to nowhere just trying out CSS</a>
+          <ul>
+            <li>Ul child of div</li>
+            <li>One cup</li>
+            <li>Three spoons of chocolate mix</li>
+            <li>Milk as you want</li>
+          </ul>
+        </div>
+        <div>
+          <div id="platano">
+            <p>p Child of div id platano - This is going extremely well, don't you think?
+              <a href="">A Child of p - This is a link to nowhere just trying out CSS</a>
             </p>
           </div>
-          <p> child of div - I like learning HTML and CSS seems fun as well.</p>
+          <p>p child of div - I like learning HTML and CSS seems fun as well.</p>
         </div>
         <div class="learning">
-          <p> child of div - I hope you will learn a lot</p>
+          <p class="platano"> p child of div class platano - I hope you will learn a lot</p>
         </div>
       </article>
 
+      <h2>This h2 is the brother of a div </h2>
+      <div>This div is the brother of a h2</div>
+
       <article>
-        <h1>First experiences with CSS and HTML together.</h1>
-        <p> Child of article - Let's see if we are able to make this work as it should.
-          <h3>This is a list for the links to other pages.</h3>
+        <h1> h1 child of article First experiences with CSS and HTML together.</h1>
+        <p> p Child of article - Let's see if we are able to make this work as it should.
+          <h3>h3 child of p - This is a list for the links to other pages.</h3>
           <ol>
+            <li>Ol child of p</li>
             <li><a href="secondexercise.html">Segundo ejercicio</a></li>
           </ol>
         </p>

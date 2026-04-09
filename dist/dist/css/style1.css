@@ -28,3 +28,20 @@ h3 {
 body ol {
   color: orange;
 }
+
+*.amarillo {
+  color: palevioletred;
+}
+
+body > ul {
+  background-color: blueviolet;
+}
+
+p > a {
+  background-color: brown;
+  color: white;
+}
+
+#platano {
+  font-size: 0.5em;
+}
