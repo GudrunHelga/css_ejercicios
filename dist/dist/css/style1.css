@@ -2,17 +2,9 @@ div > div {
   color: lch(67.05% 85.52 59.95);
 }
 
-p > span {
+p > * {
   background-color: yellow;
   color: aqua;
-}
-
-p > a {
-  color: purple;
-}
-
-article > p {
-  font-size: 1.5em;
 }
 
 article p {
@@ -25,15 +17,15 @@ h3 {
   background-color: goldenrod;
 }
 
-body ol {
+body > ul {
   color: orange;
 }
 
-*.amarillo {
+.amarillo {
   color: palevioletred;
 }
 
-body > ul {
+body > ol {
   background-color: blueviolet;
 }
 
@@ -46,7 +38,7 @@ p > a {
   font-size: 0.5em;
 }
 
-h2 + div {
+h2 ~ div {
   background-color: aquamarine;
   color: blue;
 }
@@ -56,7 +48,7 @@ ul p.paisa {
   color: bisque;
 }
 
-header > h1.headertitle,
+h1.headertitle,
 h2.headertitle,
 h3.headertitle {
   font: 1.5em;
